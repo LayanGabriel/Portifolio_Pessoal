@@ -1,15 +1,16 @@
 "use client";
 
 import React from "react";
+import styles from '../styles/about.module.css';
 
 export default function About() {
   return (
-    <section className="about-section">
-      <div className="container">
-        <div className="about-content">
-          <div className="about-text">
-            <h2 className="about-title">Um pouco sobre mim</h2>
-            <div className="about-paragraphs">
+    <section className={styles.aboutSection}>
+      <div className={styles.container}>
+        <div className={styles.aboutContent}>
+          <div className={styles.aboutText}>
+            <h2 className={styles.aboutTitle}>Um pouco sobre mim</h2>
+            <div className={styles.aboutParagraphs}>
               <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque ipsum,  
                 scelerisque proin consequat tristique tortor, amet nullam. Eu purus  
@@ -25,30 +26,10 @@ export default function About() {
                 justo venenatis a.
               </p>
             </div>
-            
-            <div className="divider"></div>
-            
-            <div className="contacts-section">
-              <h3 className="contacts-title">Contatos</h3>
-              <div className="contact-info">
-                <div className="contact-item">
-                  <span className="contact-label">Email:</span>
-                  <span className="contact-value">fulano@email.com</span>
-                </div>
-                <div className="contact-item">
-                  <span className="contact-label">Telefone:</span>
-                  <span className="contact-value">(11) 99999-9999</span>
-                </div>
-                <div className="contact-item">
-                  <span className="contact-label">Localização:</span>
-                  <span className="contact-value">São Paulo, SP</span>
-                </div>
-              </div>
-            </div>
           </div>
           
-          <div className="about-image">
-            <div className="image-placeholder-large">
+          <div className={styles.aboutImage}>
+            <div className={styles.imagePlaceholderLarge}>
               {/* Espaço para sua foto */}
             </div>
           </div>

@@ -1,5 +1,9 @@
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+import "../../styles/globals.css";
+import "../../styles/featureWorks.module.css";
+import "../../styles/hero.module.css";
+import "../../styles/navBar.module.css";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

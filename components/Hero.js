@@ -1,26 +1,27 @@
 "use client";
 
 import React from "react";
+import styles from '../styles/hero.module.css';
 
 export default function Hero() {
   return (
-    <section className="hero">
-      <div className="hero-content">
-        <h1 className="hero-welcome">Seja Bem-Vindo</h1>
-        <h2 className="hero-title">
-          Eu sou <span className="hero-name">Fulano</span>,
+    <section className={styles.hero}>
+      <div className={styles.heroContent}>
+        <h1 className={styles.heroWelcome}>Seja Bem-Vindo</h1>
+        <h2 className={styles.heroTitle}>
+          Eu sou <span className={styles.heroName}>Fulano</span>,
           <br />
-          Designer de <span className="highlight">UI/UX</span>
+          Designer de <span className={styles.highlight}>UI/UX</span>
           <br />
-          e <span className="highlight">Desenvolvedor</span>
+          e <span className={styles.highlight}>Desenvolvedor</span>
         </h2>
-        <div className="hero-buttons">
-          <a href="#projetos" className="btn btn-primary">Ver Projetos</a>
-          <a href="#contato" className="btn btn-secondary">Contatos</a>
+        <div className={styles.heroButtons}>
+          <a href="#projetos" className={`${styles.btn} ${styles.btnPrimary}`}>Ver Projetos</a>
+          <a href="#contato" className={`${styles.btn} ${styles.btnSecondary}`}>Contatos</a>
         </div>
       </div>
       
-      <div className="hero-image">
+      <div className={styles.heroImage}>
         {/* Adicione uma imagem aqui posteriormente */}
       </div>
     </section>
