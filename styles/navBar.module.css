@@ -1,0 +1,156 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header.visible {
+  transform: translateY(0);
+}
+
+.header.hidden {
+  transform: translateY(-100%);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.logo strong {
+  font-weight: 900;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+  margin-right: auto;
+  margin-left: 60px;
+}
+
+.navLinks li a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.3s ease;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.navLinks li a:hover {
+  color: #555;
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.contactButton {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 1rem;
+}
+
+.contactButton:hover {
+  background: #333;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 15px;
+}
+
+.socialIcons a {
+  background-color: #444;
+  padding: 8px;
+  border-radius: 6px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+  text-decoration: none;
+}
+
+.socialIcons a:hover {
+  background-color: #666;
+}
+
+.socialIcons svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+    gap: 20px;
+  }
+  
+  .navLinks {
+    margin-left: 30px;
+    gap: 20px;
+    font-size: 1rem;
+  }
+  
+  .navActions {
+    gap: 15px;
+  }
+  
+  .contactButton {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .navLinks {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    margin: 15px 0 0 0;
+  }
+  
+  .logo {
+    margin-right: auto;
+  }
+  
+  .navActions {
+    margin-left: auto;
+  }
+}
