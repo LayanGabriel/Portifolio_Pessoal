@@ -5,7 +5,4 @@ body {
   margin: 0;
 }
 
-/* Para garantir que o conteúdo não fique atrás do navbar fixo */
-main {
-  margin-top: 80px;
-}
+

@@ -2,6 +2,7 @@
 
 import React from "react";
 import styles from '../styles/hero.module.css';
+import Image from 'next/image';
 
 export default function Hero() {
   return (
@@ -20,10 +21,16 @@ export default function Hero() {
           <a href="#contato" className={`${styles.btn} ${styles.btnSecondary}`}>Contatos</a>
         </div>
       </div>
-      
-      <div className={styles.heroImage}>
-        {/* Adicione uma imagem aqui posteriormente */}
-      </div>
+
+
+      <Image
+        src="/imgHero.png"
+        alt="Imagem do Herói"
+        width={700}
+        height={600}
+        className={styles.heroImage}
+      />
+
     </section>
   );
 }

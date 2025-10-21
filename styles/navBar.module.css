@@ -5,7 +5,7 @@
   right: 0;
   z-index: 1000;
   transition: transform 0.3s ease;
-  background: white;
+  background: rgb(253, 253, 253);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -24,13 +24,14 @@
   padding: 20px 40px;
   max-width: 1400px;
   margin: 0 auto;
-  gap: 40px;
+  gap: 10px;
 }
 
 .logo {
   font-size: 1.5rem;
   font-weight: bold;
   flex-shrink: 0;
+  margin-left: 25px;
 }
 
 .logo strong {
@@ -51,7 +52,7 @@
 
 .navLinks li a {
   text-decoration: none;
-  color: black;
+  color: rgb(0, 0, 0);
   transition: color 0.3s ease;
   font-weight: 500;
   cursor: pointer;
@@ -64,13 +65,13 @@
 .navActions {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 30px;
   flex-shrink: 0;
 }
 
 .contactButton {
-  background: black;
-  color: white;
+  background: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
   border: none;
   padding: 10px 25px;
   border-radius: 6px;
@@ -81,19 +82,19 @@
 }
 
 .contactButton:hover {
-  background: #333;
+  background: #2c2c2c;
 }
 
 .socialIcons {
   display: flex;
-  gap: 15px;
+  gap: 25px;
 }
 
 .socialIcons a {
   background-color: #444;
   padding: 8px;
   border-radius: 6px;
-  color: white;
+  color: rgb(255, 255, 255);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -110,23 +111,23 @@
   height: 20px;
 }
 
-/* Responsivo */
+
 @media (max-width: 768px) {
   .navbar {
     padding: 15px 20px;
     gap: 20px;
   }
-  
+
   .navLinks {
     margin-left: 30px;
     gap: 20px;
     font-size: 1rem;
   }
-  
+
   .navActions {
     gap: 15px;
   }
-  
+
   .contactButton {
     padding: 8px 16px;
     font-size: 0.9rem;
@@ -138,18 +139,18 @@
     flex-wrap: wrap;
     justify-content: center;
   }
-  
+
   .navLinks {
     order: 3;
     width: 100%;
     justify-content: center;
     margin: 15px 0 0 0;
   }
-  
+
   .logo {
     margin-right: auto;
   }
-  
+
   .navActions {
     margin-left: auto;
   }

@@ -6,7 +6,7 @@ import Autoplay from 'embla-carousel-autoplay';
 import styles from '../styles/testemonials.module.css';
 
 const Testimonials = () => {
-  const [emblaRef, emblaApi] = useEmblaCarousel({ 
+  const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: true,
     align: 'start',
     slidesToScroll: 2
@@ -85,13 +85,13 @@ const Testimonials = () => {
         <p className={styles.sectionSubtitle}>Alguns depoimentos dos meus clientes.</p>
 
         <div className={styles.carouselContainer}>
-          <button 
-            className={styles.navButton} 
+          <button
+            className={styles.navButton}
             onClick={scrollPrev}
             aria-label="Depoimentos anteriores"
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-              <path d="M15 18L9 12L15 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M15 18L9 12L15 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
 
@@ -109,13 +109,13 @@ const Testimonials = () => {
             </div>
           </div>
 
-          <button 
-            className={styles.navButton} 
+          <button
+            className={styles.navButton}
             onClick={scrollNext}
             aria-label="Próximos depoimentos"
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-              <path d="M9 18L15 12L9 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M9 18L15 12L9 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </button>
         </div>
