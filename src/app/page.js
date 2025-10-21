@@ -7,6 +7,7 @@ import FeaturedWorks from "../../components/FeaturedWorks";
 import About from "../../components/About";
 import Testemonials from "../../components/Testemonials";
 import ModalContato from "../../components/ModalContato";
+import Footer from "../../components/Footer";
 import { useState } from "react";
 
 export default function Home() {
@@ -19,7 +20,7 @@ export default function Home() {
     <>
       <Navbar onOpenContact={openModal} />
       
-      {/* Adicionando IDs para as seções para navegação âncora */}
+      
       <section id="inicio">
         <Hero />
       </section>
@@ -37,6 +38,7 @@ export default function Home() {
       </section>
 
       <ModalContato isOpen={isModalOpen} onClose={closeModal} />
+      <Footer />
     </>
   );
 }

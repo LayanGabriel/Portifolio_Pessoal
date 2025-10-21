@@ -3,6 +3,15 @@ import "../../styles/globals.css";
 import "../../styles/featureWorks.module.css";
 import "../../styles/hero.module.css";
 import "../../styles/navBar.module.css";
+import { Eczar } from 'next/font/google';
+
+const eczar = Eczar({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-eczar'
+});
+
+
 
 
 const geistSans = Geist({
@@ -23,7 +32,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className={`${eczar.variable} ${geistSans.variable} ${geistMono.variable}`}>
         {children}
       </body>
     </html>

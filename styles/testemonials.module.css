@@ -1,15 +1,16 @@
 .testimonialsSection {
   padding: 80px 40px;
-  background: #f8f9fa;
+  background: #ffffff;
 }
 
 .container {
-  max-width: 1400px;
+  max-width: 1800px;
   margin: 0 auto;
   text-align: center;
 }
 
 .sectionTitle {
+  font-family: var(--font-eczar), serif;
   font-size: 2.5rem;
   font-weight: 700;
   color: #222;
@@ -26,9 +27,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 40px;
   margin: 0 auto 40px;
-  max-width: 1300px;
+  max-width: 1500px;
 }
 
 .carouselViewport {
@@ -39,7 +40,7 @@
 
 .carouselContainerInner {
   display: flex;
-  gap: 30px;
+  gap: 50px;
   padding: 10px 5px;
 }
 
@@ -49,22 +50,22 @@
 }
 
 .testimonialCard {
-  background: white;
+  background: rgb(255, 254, 254);
   border-radius: 16px;
   padding: 40px 35px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-  border: 1px solid #e9ecef;
   height: 280px;
+  width: 500px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   position: relative;
   transition: all 0.3s ease;
+  margin: 0 auto; /* Centraliza o card quando estiver sozinho */
 }
 
 .testimonialCard:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
 }
 
 .quoteIcon {
@@ -102,7 +103,7 @@
 }
 
 .navButton {
-  background: white;
+  background: rgb(255, 255, 255);
   border: 2px solid #e9ecef;
   border-radius: 50%;
   width: 50px;
@@ -114,12 +115,12 @@
   transition: all 0.3s ease;
   color: #333;
   flex-shrink: 0;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .navButton:hover {
   background: #000;
-  color: white;
+  color: rgb(255, 255, 255);
   border-color: #000;
   transform: scale(1.05);
 }
@@ -151,41 +152,37 @@
   transform: scale(1.2);
 }
 
-/* Responsivo */
-@media (max-width: 1200px) {
+/* Responsivo - TABLET */
+@media (max-width: 1100px) {
   .carouselContainer {
-    max-width: 1100px;
-  }
-  
-  .testimonialCard {
-    height: 300px;
-    padding: 35px 30px;
+    max-width: 1000px;
   }
 }
 
+/* Responsivo - TABLET MENOR */
 @media (max-width: 1024px) {
   .carouselSlide {
     flex: 0 0 calc(50% - 15px);
   }
-  
+
   .navButton {
     width: 45px;
     height: 45px;
   }
 }
 
-@media (max-width: 900px) {
+/* MOBILE - A partir daqui mostramos 1 card por vez */
+@media (max-width: 968px) {
   .carouselSlide {
-    flex: 0 0 80%;
+    flex: 0 0 100%; /* Um card por vez */
   }
   
   .testimonialCard {
-    height: 280px;
-    padding: 30px 25px;
+    margin: 0 auto; /* Centraliza o card */
   }
   
-  .testimonialText {
-    -webkit-line-clamp: 4;
+  .carouselContainerInner {
+    gap: 30px;
   }
 }
 
@@ -193,53 +190,56 @@
   .testimonialsSection {
     padding: 60px 20px;
   }
-  
+
   .sectionTitle {
     font-size: 2rem;
   }
-  
+
   .sectionSubtitle {
     font-size: 1.1rem;
     margin-bottom: 40px;
   }
-  
+
   .carouselContainer {
     flex-direction: column;
-    gap: 15px;
+    gap: 20px;
+    max-width: 100%;
   }
-  
+
   .navButton {
     order: 2;
     width: 45px;
     height: 45px;
   }
-  
+
   .carouselViewport {
     order: 1;
     width: 100%;
   }
-  
+
   .carouselSlide {
     flex: 0 0 100%;
   }
-  
+
   .testimonialCard {
     padding: 30px 25px;
     height: auto;
     min-height: 220px;
+    width: 100%; /* Em mobile, ocupa toda a largura disponível */
+    max-width: 500px; /* Mas mantém o máximo de 500px */
   }
-  
+
   .testimonialText {
     font-size: 1rem;
     -webkit-line-clamp: 4;
   }
-  
+
   .quoteIcon {
     font-size: 50px;
     top: 15px;
     left: 20px;
   }
-  
+
   .carouselContainerInner {
     gap: 20px;
   }
@@ -250,29 +250,28 @@
     padding: 25px 20px;
     min-height: 200px;
   }
-  
+
   .testimonialText {
     font-size: 0.95rem;
     line-height: 1.5;
   }
-  
+
   .navButton {
     width: 40px;
     height: 40px;
   }
-  
+
   .dot {
     width: 8px;
-    height: 8px;
   }
 }
 
-/* Animações suaves */
 @keyframes fadeInUp {
   from {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);

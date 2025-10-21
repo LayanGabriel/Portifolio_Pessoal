@@ -19,9 +19,9 @@ export default function ModalContato({ isOpen, onClose }) {
         <button className={styles.closeButton} onClick={onClose}>
           <FaTimes />
         </button>
-        
+
         <h2 className={styles.modalTitle}>Entre em Contato</h2>
-        
+
         <div className={styles.contactInfo}>
           <div className={styles.contactItem}>
             <div className={styles.contactIcon}>
@@ -56,9 +56,9 @@ export default function ModalContato({ isOpen, onClose }) {
             <div className={styles.contactDetails}>
               <h3>Localização</h3>
               <p>São Paulo, SP</p>
-              <a 
-                href="https://maps.google.com/?q=São+Paulo,SP" 
-                target="_blank" 
+              <a
+                href="https://maps.google.com/?q=São+Paulo,SP"
+                target="_blank"
                 rel="noopener noreferrer"
                 className={styles.contactLink}
               >
@@ -71,27 +71,27 @@ export default function ModalContato({ isOpen, onClose }) {
         <div className={styles.socialSection}>
           <h3 className={styles.socialTitle}>Redes Sociais</h3>
           <div className={styles.socialIcons}>
-            <a 
-              href="https://instagram.com" 
-              target="_blank" 
+            <a
+              href="https://instagram.com"
+              target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}
             >
               <FaInstagram />
               <span>Instagram</span>
             </a>
-            <a 
-              href="https://pinterest.com" 
-              target="_blank" 
+            <a
+              href="https://pinterest.com"
+              target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}
             >
               <FaPinterestP />
               <span>Pinterest</span>
             </a>
-            <a 
-              href="https://linkedin.com" 
-              target="_blank" 
+            <a
+              href="https://linkedin.com"
+              target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}
             >
@@ -105,21 +105,21 @@ export default function ModalContato({ isOpen, onClose }) {
           <h3 className={styles.formTitle}>Ou envie uma mensagem</h3>
           <form className={styles.form}>
             <div className={styles.formGroup}>
-              <input 
-                type="text" 
+              <input
+                type="text"
                 placeholder="Seu nome"
                 className={styles.formInput}
               />
             </div>
             <div className={styles.formGroup}>
-              <input 
-                type="email" 
+              <input
+                type="email"
                 placeholder="Seu email"
                 className={styles.formInput}
               />
             </div>
             <div className={styles.formGroup}>
-              <textarea 
+              <textarea
                 placeholder="Sua mensagem"
                 rows="4"
                 className={styles.formTextarea}
